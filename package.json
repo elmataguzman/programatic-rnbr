@@ -1,0 +1,14 @@
+{
+  "name": "runbear-use-cases-css",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.cjs -i ./src/styles/use-cases.input.css -o ./public/assets/css/use-cases.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.cjs -i ./src/styles/use-cases.input.css -o ./public/assets/css/use-cases.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "postcss": "^8.4.0",
+    "autoprefixer": "^10.4.0"
+  }
+}
